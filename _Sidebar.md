@@ -1,0 +1,28 @@
+**[Infisical SDKs](Home)**
+
+- [Docs site](https://grow-codes-packages.github.io/infisical/)
+- [Repository](https://github.com/grow-codes-packages/infisical)
+
+- [Api](Api)
+- [Client](Client)
+- [Compatibility](Compatibility)
+- [Configuration](Configuration)
+- [Docker Testing](Docker-Testing)
+- [Errors](Errors)
+- [Functions](Functions)
+- [Hooks](Hooks)
+- [Overview](Overview)
+- [Install](Install)
+- [License](License)
+- [Quickstart](Quickstart)
+- [Redaction](Redaction)
+- [Secrets](Secrets)
+- [Troubleshooting](Troubleshooting)
+- **Functions**
+  - [Auth](Functions-Auth)
+  - [Env](Functions-Env)
+  - [Folders](Functions-Folders)
+  - [Projects](Functions-Projects)
+  - [Secrets Api](Functions-Secrets-Api)
+  - [Secrets Provider](Functions-Secrets-Provider)
+  - [Tags Imports](Functions-Tags-Imports)
